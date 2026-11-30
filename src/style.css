@@ -1,0 +1,31 @@
+/* COSMIC Wave Dock — translucent floating style (GTK4 CSS only). */
+
+window.dock-window {
+    background: transparent;
+    box-shadow: none;
+}
+
+.dock-pill {
+    background-color: rgba(30, 30, 36, 0.55); /* opacity overridden at runtime */
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+}
+
+.dock-icon {
+    -gtk-icon-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes dock-launch-pulse {
+    0%   { opacity: 1.0; }
+    50%  { opacity: 0.35; }
+    100% { opacity: 1.0; }
+}
+
+.dock-icon.launching {
+    animation: dock-launch-pulse 0.7s ease-in-out infinite;
+}
+
+.dock-icon.launch-error {
+    -gtk-icon-effect: dim;
+}

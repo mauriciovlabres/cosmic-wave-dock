@@ -1,0 +1,7 @@
+# Python dependencies for COSMIC Wave Dock.
+#
+# PyGObject is provided by the system package `python3-gi` (installed by
+# install.sh via apt). Do NOT `pip install` it on Pop!_OS 24.04 unless you know
+# what you are doing: it requires a full C toolchain and GTK dev headers.
+# This file documents the minimum supported version.
+PyGObject>=3.48
